@@ -45,7 +45,7 @@ The program:
 git clone https://github.com/<your-username>/<your-repo-name>.git
 
 # Navigate to the project directory
-cd <your-repo-name>
+cd `<your-repo-name>`
 
 # Compile the program
 javac GFG.java
