@@ -61,4 +61,10 @@ java GFG
 
 ---
 
+License 📜
+
+This project is open source under the MIT License.
+
+---
+
 This code was created by Kristijan Jordanovski.
